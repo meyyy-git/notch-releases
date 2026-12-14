@@ -1,0 +1,28 @@
+# Privacy
+
+Notch runs on your own PC. This page lists what leaves it and what stays.
+
+## Activation
+
+When you activate, renew (about once a week), or deactivate, Notch sends these to the license server at `bridge.kucingbebal.id`:
+
+- your activation code
+- an ID for your PC. It is a one-way hash of the Windows machine ID, so the server never sees the original ID.
+- your PC's name, so the seller can tell your PCs apart when you ask for help
+- the Notch version
+
+The server stores the code, the hashed PC ID, the PC name, and the times of activation and last renewal. It also keeps the note the seller wrote when creating your code, usually your name, email, or order number. Your IP address is used only to limit repeated attempts and is not stored by the license server. The server sits behind Cloudflare, which processes requests under its own privacy policy.
+
+This data is used to check that a code is valid and to count how many PCs use it. It is not sold or shared. To have your activation data removed, contact kucingbebal. Removing it deactivates Notch on your PCs.
+
+## Your overlay
+
+Your Trakteer and Tako overlay links stay on your PC, inside OBS. Notch talks to Trakteer and Tako directly from your PC to show your alerts. Nothing about your alerts or supporters is sent to kucingbebal.
+
+## Lyrics
+
+To find lyrics, Notch sends the song's title, artist, and length from your PC to public lyric services such as lrc.red, Better Lyrics, PaxSenix, LyricsPlus, Unison, and LRCLIB. If you fill in the optional lrc.red email, it is sent to lrc.red and to no one else.
+
+## Files on your PC
+
+Notch keeps its settings, your activation, and a short diagnostic log in `%APPDATA%\Notch`. The log hides your overlay keys. Deleting that folder removes them. Lyrics that were already found are cached in OBS's own browser storage.
