@@ -19,10 +19,12 @@ This data is used to check that a code is valid and to count how many PCs use it
 
 Your Trakteer and Tako overlay links stay on your PC, inside OBS. Notch talks to Trakteer and Tako directly from your PC to show your alerts. Nothing about your alerts or supporters is sent to kucingbebal.
 
+If you use a custom design that loads images or fonts from the web, those are requested from the addresses in the design. Your overlay link is not sent along.
+
 ## Lyrics
 
 To find lyrics, Notch sends the song's title, artist, and length from your PC to public lyric services such as lrc.red, Better Lyrics, PaxSenix, LyricsPlus, Unison, and LRCLIB. If you fill in the optional lrc.red email, it is sent to lrc.red and to no one else.
 
 ## Files on your PC
 
-Notch keeps its settings, your activation, and a short diagnostic log in `%APPDATA%\Notch`. The log hides your overlay keys. Deleting that folder removes them. Lyrics that were already found are cached in OBS's own browser storage.
+Notch keeps its settings, your activation, any custom designs, and a short diagnostic log in `%APPDATA%\Notch`. The log hides your overlay keys. Deleting that folder removes them. Lyrics that were already found are cached in OBS's own browser storage.

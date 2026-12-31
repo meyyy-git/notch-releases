@@ -1,6 +1,6 @@
 # Notch
 
-An overlay theme for Trakteer and Tako alerts, shaped like an iPhone-style notch at the top of your OBS scene. It shows the time while things are quiet, then expands to play support alerts, TTS, mediashare videos, and requested songs with synced lyrics.
+An overlay theme for Trakteer and Tako alerts, shaped like an iPhone-style notch at the top or bottom of your OBS scene. It shows the time while things are quiet, then expands to play support alerts, TTS, mediashare videos, and requested songs with synced lyrics.
 
 **[Download the latest Notch.exe](https://github.com/meyyy-git/notch-releases/releases/latest)**
 
@@ -11,7 +11,9 @@ Notch needs an activation code to run in OBS. You can download it and look at th
 - Works with Trakteer, Tako, or both at once. With both, alerts share one queue and take turns, each in its platform's color, and requested songs play in the order they came in.
 - Plays ringtones, TTS, voice notes, images, and YouTube or TikTok mediashare inside the notch.
 - Shows synced lyrics for requested songs, word by word when available, and romaji for Japanese songs.
-- Lets you change the accent color, the clock format, what the notch shows when idle, and whether lyrics appear. Changes reach OBS within a couple of seconds.
+- Lets you change the accent color, the position (top or bottom), the clock format, what the notch shows when idle, and whether lyrics appear. Changes reach OBS within a couple of seconds.
+- Lets you turn media share and song share on or off for each platform. When song share is off, new songs aren't marked as played.
+- Takes your own HTML and CSS for the alert card, if you want a different design.
 - Stays light while you stream: in the tray it uses about 12 MB of memory and no CPU.
 
 ## Get a code
@@ -36,6 +38,16 @@ To buy an activation code, contact kucingbebal on [Trakteer](https://trakteer.id
 Use only one Notch source in OBS. Two sources with the same overlay link take alerts and songs from each other.
 
 Windows may show a SmartScreen warning the first time because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
+
+## Using your own alert design
+
+1. Open the tab you use in OBS (Trakteer, Tako, or Trakteer + Tako) and find **Custom design**.
+2. Switch **Alert design** to **Custom**, then click **Edit HTML** or **Edit CSS**. The files start as a copy of the original design, with every option explained at the top.
+3. Save the file. OBS picks it up in a couple of seconds, or with the next alert if one is on screen.
+
+Place what you need with `{name}`, `{amount}`, `{price}`, `{message}`, `{avatar}`, `{media}`, `{date}`, and `{time}`. The clock and the song display can be restyled with CSS. JavaScript, iframes, and forms are removed from designs, but you should still only use designs from people you trust.
+
+**Reset** brings back the original design and keeps your files as `.bak` copies.
 
 ## Moving to another PC
 
