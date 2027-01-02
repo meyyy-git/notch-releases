@@ -9,7 +9,7 @@ Notch is in closed beta. You need an activation code to run it in OBS, but anyon
 ## What it does
 
 - Works with Trakteer, Tako, Saweria, or any mix of them. Combined, alerts share one queue and take turns, each in its platform's color, and requested songs play in the order they came in.
-- Plays ringtones, TTS, voice notes, images, Saweria soundboard, and YouTube or TikTok mediashare inside the notch.
+- Plays ringtones, TTS, voice notes, images, GIFs, Saweria soundboard, and YouTube or TikTok mediashare inside the notch.
 - Shows synced lyrics for requested songs, word by word when available. Songs in Japanese, Korean, Chinese, and other scripts show in Latin letters when a romanized version exists.
 - Lets you change the accent color, the position (top or bottom), the clock format, what the notch shows when idle, and whether lyrics appear. Changes reach OBS within a couple of seconds.
 - Lets you turn media share on or off for each platform, and song share for Trakteer and Tako. With media share off, donations with a video don't appear at all. With song share off, new songs aren't marked as played.

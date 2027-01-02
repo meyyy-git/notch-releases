@@ -17,7 +17,7 @@ This data is used to check that a code is valid and to count how many PCs use it
 
 ## Your overlay
 
-Your Trakteer, Tako, and Saweria links stay on your PC: inside OBS, and in Notch's own folder so you don't have to paste them again. Notch encrypts its copy with your Windows account, so the file can't be read on another PC or by another Windows user. Notch talks to those platforms directly from your PC to show your alerts. Nothing about your alerts or supporters is sent to kucingbebal.
+Your Trakteer, Tako, and Saweria links stay on your PC: inside OBS, and in Notch's own folder so you don't have to paste them again. Notch encrypts its copy with your Windows account, so the file can't be read on another PC or by another Windows user. Notch talks to those platforms directly from your PC to show your alerts. Videos and GIFs in a donation load from the service that hosts them, such as YouTube, TikTok, or Giphy. Nothing about your alerts or supporters is sent to kucingbebal.
 
 If you use a custom design that loads images or fonts from the web, those are requested from the addresses in the design. Your overlay link is not sent along.
 
