@@ -17,9 +17,13 @@ This data is used to check that a code is valid and to count how many PCs use it
 
 ## Your overlay
 
-Your Trakteer, Tako, and Saweria links stay on your PC, inside OBS. Notch talks to those platforms directly from your PC to show your alerts. Nothing about your alerts or supporters is sent to kucingbebal.
+Your Trakteer, Tako, and Saweria links stay on your PC: inside OBS, and in Notch's own folder so you don't have to paste them again. Notch encrypts its copy with your Windows account, so the file can't be read on another PC or by another Windows user. Notch talks to those platforms directly from your PC to show your alerts. Nothing about your alerts or supporters is sent to kucingbebal.
 
 If you use a custom design that loads images or fonts from the web, those are requested from the addresses in the design. Your overlay link is not sent along.
+
+## Updates
+
+When Notch starts and when you open its window, it asks GitHub for the latest version of Notch. If you click **Update now**, it downloads the new version from GitHub. GitHub sees your IP address and the Notch version you have, as with any download. Your links, activation code, and settings are not sent.
 
 ## Lyrics
 
@@ -27,4 +31,4 @@ To find lyrics, Notch sends the song's title, artist, and length from your PC to
 
 ## Files on your PC
 
-Notch keeps its settings, your activation, any custom designs, and a short diagnostic log in `%APPDATA%\Notch`. The log hides your overlay keys. Deleting that folder removes them. Lyrics that were already found are cached in OBS's own browser storage.
+Notch keeps its settings, your overlay links (encrypted), your activation, any custom designs, and a short diagnostic log in `%APPDATA%\Notch`. The log hides your overlay keys. Deleting that folder removes them. Lyrics that were already found are cached in OBS's own browser storage.
